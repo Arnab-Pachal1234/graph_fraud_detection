@@ -1,0 +1,8 @@
+torch
+torch-geometric
+neo4j
+pandas
+numpy
+python-dotenv
+scikit-learn
+tqdm
